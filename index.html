@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="OBOL — 아카데미 수상 영화 속 명대사를 무작위로 보여주는 명언수첩"
+    />
+    <title>OBOL — One Bite One Line</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="card" aria-label="OBOL 명언수첩">
+      <header class="card__header">
+        <span class="card__line" aria-hidden="true"></span>
+        <p class="card__brand">One Bite One Line</p>
+        <span class="card__line" aria-hidden="true"></span>
+        <button
+          class="theme-toggle"
+          id="btn-theme"
+          type="button"
+          aria-label="다크 테마로 변경"
+        >
+          🌙
+        </button>
+      </header>
+
+      <section class="card__content">
+        <blockquote class="quote">
+          <p class="quote__english" id="quote-english"></p>
+          <p class="quote__korean" id="quote-korean"></p>
+        </blockquote>
+        <p class="quote__meta" id="quote-meta"></p>
+      </section>
+
+      <footer class="card__footer">
+        <span class="card__line" aria-hidden="true"></span>
+        <div class="card__footer-row">
+          <p class="card__credit">Developed by Sso</p>
+          <p class="card__hint">← → arrow keys</p>
+        </div>
+      </footer>
+
+      <nav class="card__nav" aria-label="명언 탐색">
+        <button class="nav-btn" id="btn-prev" type="button" aria-label="이전 명언">
+          ←
+        </button>
+        <button class="nav-btn" id="btn-next" type="button" aria-label="다음 명언">
+          →
+        </button>
+      </nav>
+    </main>
+
+    <script src="quotes.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
